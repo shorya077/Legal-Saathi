@@ -77,9 +77,20 @@ a:hover { color: var(--accent-strong); }
 }
 .topbar, footer { justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .topbar { padding: 18px 32px; }
-.wordmark { align-items: baseline; gap: 10px; text-decoration: none; font-size: 19px; color: var(--ink); }
-.wordmark span { font: 32px "Tiro Devanagari Hindi", serif; color: var(--coral); }
-.wordmark b { font-weight: 600; }
+.wordmark { gap: 10px; text-decoration: none; white-space: nowrap; }
+.wordmark-icon { width: 44px; height: 44px; flex: none; }
+.wordmark-text { display: grid; gap: 2px; }
+.wordmark [lang="hi"] { font: 23px/1.1 "Tiro Devanagari Hindi", serif; color: #F19B8B; }
+.wordmark [lang="hi"] span { color: #81E5C3; }
+.wordmark b { font: 600 15px/1.1 var(--sans); color: #FFFFFF; }
+[data-theme="light"] .wordmark-icon {
+  border-radius: 23%;
+  box-shadow: 0 0 0 1px #334155, inset 0 0 0 2.5px #334155;
+}
+[data-theme="light"] .wordmark-text {
+  -webkit-text-stroke: 2px #263344;
+  paint-order: stroke fill;
+}
 nav { gap: 4px; }
 nav button, .chip, #sendBtn, #clearBtn, #deepSwitch { min-height: 44px; border-radius: 22px; }
 nav button { padding: 0 18px; font-size: 15px; }
@@ -870,8 +881,10 @@ dialog::backdrop { background: #0009; }
   .ghost-btn { min-height: 44px; }
 }
 @media (max-width: 380px) {
-  .wordmark { font-size: 16px; gap: 6px; }
-  .wordmark span { font-size: 26px; }
+  .wordmark { gap: 7px; }
+  .wordmark-icon { width: 38px; height: 38px; }
+  .wordmark [lang="hi"] { font-size: 20px; }
+  .wordmark b { font-size: 13px; }
   h1 { font-size: 32px; }
   #uploadDrop { font-size: 13px; }
   #typeFilters { gap: 4px; }
