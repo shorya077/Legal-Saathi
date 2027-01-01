@@ -124,10 +124,3 @@ The suite exercises health and status reporting, retrieval, answers, uploads,
 outcome analysis, input validation and static assets. Checks depend on provider
 availability. Configured providers may receive test requests.
 
-## Attribution
-
-Legal Saathi builds on [Legal-RAG](https://github.com/shorya077/Legal-RAG).
-The original [Nyaya project by spearb0lt](https://github.com/spearb0lt/Legal-RAG)
-was built for the **ILTN Vibeathon**. This edition
-updates the branding and interface colours while retaining the original
-FastAPI application, retrieval pipeline and bundled index.
