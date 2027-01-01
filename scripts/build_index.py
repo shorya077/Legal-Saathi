@@ -1,5 +1,5 @@
 """
-Build the compact, deploy-ready search index for Nyaya.
+Build the compact, deploy-ready search index for Legal Saathi.
 
 Reads the legacy ChromaDB sqlite corpus, re-embeds every chunk with the local
 ONNX MiniLM model, and writes small artifacts that the web app loads at boot
@@ -289,7 +289,7 @@ def write_chunks_db(records: list[dict], path: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build the Nyaya search index.")
+    parser = argparse.ArgumentParser(description="Build the Legal Saathi search index.")
     parser.add_argument(
         "--source",
         default=str(ROOT.parent / "legal-rag" / "data" / "chroma" / "chroma.sqlite3"),

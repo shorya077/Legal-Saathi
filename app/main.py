@@ -1,5 +1,5 @@
 """
-Nyaya, the ASGI entry point.
+Legal Saathi, the ASGI entry point.
 
 Run locally:
     uvicorn app.main:app --reload
@@ -50,7 +50,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title=f"{config.APP_NAME} API",
-    description="Citation grounded retrieval over a corpus of Indian law.",
+    description=config.APP_TAGLINE,
     version="1.0.0",
     lifespan=lifespan,
     docs_url="/api/docs",

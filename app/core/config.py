@@ -1,5 +1,5 @@
 """
-Central configuration for Nyaya.
+Central configuration for Legal Saathi.
 
 Everything is read from the environment so the same image runs locally and on
 Render. Nothing here is required. If no provider key is set the app still boots
@@ -49,10 +49,10 @@ def _env_bool(name: str, default: bool) -> bool:
 
 # ---------------------------------------------------------------- app
 
-APP_NAME = _env("APP_NAME", default="Nyaya") or "Nyaya"
+APP_NAME = _env("APP_NAME", default="Legal Saathi") or "Legal Saathi"
 APP_TAGLINE = (
-    _env("APP_TAGLINE", default="Citation grounded research on Indian law")
-    or "Citation grounded research on Indian law"
+    _env("APP_TAGLINE", default="AI-Powered Indian Legal Research Assistant")
+    or "AI-Powered Indian Legal Research Assistant"
 )
 PORT = _env_int("PORT", 8000)
 

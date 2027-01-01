@@ -123,7 +123,7 @@ def main() -> int:
     args = parser.parse_args()
     base = args.base.rstrip("/")
 
-    print(f"\nNyaya smoke test against {base}\n")
+    print(f"\nLegal Saathi smoke test against {base}\n")
 
     # ---------------------------------------------------------- health
     print("Health and status")
